@@ -1,0 +1,39 @@
+# id|브랜드|지점 이름|지역|주소|전화|상태(o 운영, q 확인 필요)|주소 근거|예약 열리는 시간|메모
+bp-gn|beat-phobia|비트포비아 강남던전|gangnam|서울 강남구 강남대로84길 33||o|플레이방탈출|일주일 치까지, 매일 하루씩|
+bp-gn2|beat-phobia|비트포비아 강남던전Ⅱ|gangnam|서울 강남구 테헤란로4길 32 지하 1층||o|플레이방탈출|일주일 치까지, 매일 하루씩|
+bp-luna|beat-phobia|비트포비아 던전루나|gangnam|서울 강남구 강남대로94길 20 지하 1층||o|플레이방탈출|일주일 치까지, 매일 하루씩|
+bp-stella|beat-phobia|비트포비아 던전스텔라|gangnam|서울 강남구 테헤란로14길 34 지하 1층||o|싱글즈·플레이방탈출|일주일 치까지, 매일 하루씩|
+bp-hd|beat-phobia|비트포비아 홍대던전|hongdae|서울 마포구 독막로3길 30||o|플레이방탈출|일주일 치까지, 매일 하루씩|
+bp-101|beat-phobia|비트포비아 던전101|hongdae|서울 마포구 와우산로 74 2층||o|플레이방탈출|일주일 치까지, 매일 하루씩|
+bp-hd3|beat-phobia|비트포비아 홍대던전Ⅲ|hongdae|서울 마포구 와우산로29길 21 3층||o|ELLE·플레이방탈출|일주일 치까지, 매일 하루씩|
+se-hd|seoul-escape-room|서울이스케이프룸 홍대점|hongdae|서울 마포구 와우산로17길 11 코스모스빌딩 3층|02-333-6502|o|공식 사이트||
+re-black|room-escape|룸익스케이프 신촌 블랙점|sinchon|서울 서대문구 연세로4길 6 3층||o|공식 사이트||
+re-white|room-escape|룸익스케이프 신촌 화이트점|sinchon|서울 서대문구 명물길 66 2층||o|공식 사이트||
+re-olive|room-escape|룸익스케이프 신촌 올리브점|sinchon|서울 서대문구 연세로9길 25 지하 1층||o|공식 사이트||
+re-blue|room-escape|룸익스케이프 신촌 인디고블루점|sinchon|서울 서대문구 연세로5가길 21 지하 1층||o|공식 사이트||
+ke-gn|key-escape|키이스케이프 강남점|gangnam|서울 강남구 강남대로96길 17||o|플레이방탈출|18:00|
+ke-tho|key-escape|키이스케이프 더오름|gangnam|서울 강남구 테헤란로6길 30||o|플레이방탈출|10:00|
+ke-uni|key-escape|키이스케이프 우주라이크|gangnam|서울 강남구 테헤란로6길 46 지하 1층||o|플레이방탈출|10:00|
+ke-mem|key-escape|키이스케이프 메모리컴퍼니|gangnam|서울 강남구 봉은사로2길 7 지하 1층||o|플레이방탈출|10:30|
+ke-sta|key-escape|키이스케이프 STATION|gangnam|서울 서초구 강남대로69길 11 301호||o|플레이방탈출|11:30|주소는 서초구지만 강남역 생활권입니다.
+ke-log1|key-escape|키이스케이프 LOG_IN 1|gangnam|서울 강남구 강남대로98길 16 4층||o|플레이방탈출|10:00|
+ke-log2|key-escape|키이스케이프 LOG_IN 2|gangnam|서울 강남구 강남대로98길 16 5층||o|플레이방탈출|10:00|
+ke-who|key-escape|키이스케이프 후즈데어|gangnam|서울 서초구 서초대로77길 27||o|주말토리|11:00|주소는 서초구지만 강남역 생활권입니다. 늦으면 시간을 줄이는 대신 입장이 거절될 수 있습니다.
+ke-mov|key-escape|키이스케이프 무비무드|gangnam|서울 강남구 봉은사로4길 32||o|방문 후기(브런치)|13:30|1인 1음료 주문이 필수입니다.
+ke-hd|key-escape|키이스케이프 홍대점|hongdae|서울 마포구 어울마당로 44-1||o|플레이방탈출|20:00|
+ke-baek|key-escape|키이스케이프 백산방역|hongdae|서울 마포구 와우산로29마길 27 지하 1층||o|방문 후기 요약(키자드)|09:30|
+ne-k1|next-edition|넥스트에디션 건대1호점|geondae|서울 광진구 자양동 17-5||o|공식 사이트||
+ne-k2|next-edition|넥스트에디션 건대2호점|geondae|서울 광진구 아차산로 192 별관 2·3층|02-462-1460|o|공식 사이트||
+ne-bon|next-edition|넥스트에디션 건대 보네르관|geondae|서울 광진구 아차산로31길 9-1 지하 1층||o|공식 사이트·플레이방탈출||
+ne-sil|next-edition|넥스트에디션 신림점|sillim|서울 관악구 남부순환로 1598||o|공식 사이트||
+ne-jam|next-edition|넥스트에디션 잠실점|jamsil|서울 송파구 올림픽로 118||o|공식 사이트||
+dp-gn|danpyeonseon|단편선 강남점|gangnam|서울 강남구 봉은사로4길 36 지하 1층||o|싱글즈·플레이방탈출|매일 0시, 일주일 뒤 날짜|
+dp-ss|danpyeonseon|단편선 성수점|seongsu|||o||매일 0시, 일주일 뒤 날짜|
+jg-city|jigubyeol|지구별 방탈출 홍대라스트시티점|hongdae|서울 마포구 홍익로 10 지하 2층|010-2815-4489|o|ELLE·플레이방탈출|22:00, 7일 뒤 날짜|
+jg-adv|jigubyeol|지구별 방탈출 홍대어드벤처점|hongdae|서울 마포구 와우산로21길 31 3층||o|플레이방탈출||
+jg-pic|jigubyeol|지구별 방탈출 홍대픽처스점|hongdae|||o|||
+zw-gn|zero-world|제로월드 강남점|gangnam|서울 서초구 서초대로73길 40 지하 1층||o|ELLE·플레이방탈출||주소는 서초구지만 강남역 근처입니다.
+zw-hd|zero-world|제로월드 홍대점|hongdae|서울 마포구 잔다리로6길 20-9 지하 2층||o|플레이방탈출||
+sh-j2|sherlock-holmes|셜록홈즈 잠실2호점|jamsil|서울 송파구 백제고분로7길 31 4층||q|채용 공고(알바몬)||
+sh-jn|sherlock-holmes|셜록홈즈 잠실새내점|jamsil|||q|||공식 사이트에 신규·예정으로만 표기돼 있습니다.
+sh-sc|sherlock-holmes|셜록홈즈 신촌점|sinchon|서울 서대문구 연세로 20|02-312-8944|q|114 전화번호부||공식 사이트에서 예약 링크를 찾지 못했습니다. 가기 전에 꼭 전화하세요.

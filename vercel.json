@@ -1,0 +1,44 @@
+{
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/brand/code-escape.html",
+      "destination": "/brands.html",
+      "permanent": true
+    },
+    {
+      "source": "/brand/panic-escape.html",
+      "destination": "/brands.html",
+      "permanent": true
+    },
+    {
+      "source": "/brand/secret-code.html",
+      "destination": "/brands.html",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "서울 방탈출 프랜차이즈 가이드",
+ "short_name": "방탈출 가이드",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#1B1D24",
+ "theme_color": "#1B1D24",
+ "lang": "ko",
+ "icons": [
+  {
+   "src": "/assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "테마 찾기",
+   "url": "/themes.html"
+  },
+  {
+   "name": "기록장",
+   "url": "/log.html"
+  }
+ ]
+}

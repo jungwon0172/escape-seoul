@@ -1,0 +1,8 @@
+# 이름|지역|첫 매장 id 또는 이름|첫 테마 id|둘째 매장|둘째 테마|설명
+봉은사로 이야기 코스|gangnam|dp-gn|no-shadow|ke-mov|seat-e4|단편선과 무비무드는 봉은사로4길 36번지와 32번지로 바로 옆입니다. 이야기에 집중한 뒤 음료를 마시며 가볍게 마무리하세요.
+한 건물 난이도 4 코스|gangnam|ke-log1|money-package|ke-log2|back-scene|LOG_IN 1과 2는 강남대로98길 16의 4층과 5층입니다. 어려운 테마를 먼저 하고 난이도 3으로 내려옵니다.
+테헤란로 판타지 코스|gangnam|ke-tho|angelio|ke-uni|us|더오름과 우주라이크는 테헤란로6길 30번지와 46번지입니다. 둘째 테마는 2021년 올해의 테마입니다.
+홍대 뒷골목 코스|hongdae|bp-hd3|image-laundry|ke-baek|eoduksini|와우산로29길과 29마길로 이어집니다. 둘째는 어두운 구간이 있다는 후기가 있으니 겁이 많으면 다른 테마로 바꾸세요.
+홍대 입문 코스|hongdae|jg-adv|quest|bp-101|lets-play|50분과 60분 테마라 처음 연달아 해 보기에 부담이 적습니다. 둘 다 와우산로 쪽입니다.
+신촌 알뜰 코스|sinchon|re-white|bipolo|re-black|cat-fortune|두 테마 모두 1인 2만 2천 원에 난이도 3입니다.
+건대 영화 코스|geondae|ne-k2|survivor|ne-bon|serendipity|긴장되는 65분을 먼저 하고 감성 판타지로 마무리합니다. 둘째가 100분이라 저녁 약속은 넉넉히 잡으세요.

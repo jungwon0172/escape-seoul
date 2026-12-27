@@ -1,34 +1,52 @@
 # 서울 방탈출 프랜차이즈 가이드
 
-> 서울 방탈출 카페 프랜차이즈 9곳을 지역·지점 주소·테마·수상 이력 기준으로 정리한 비공식 한국어 정보 사이트. 최종 업데이트 2026-12-01.
+> 서울 방탈출 브랜드 9곳, 지점 38곳, 테마 133종을 난이도, 인원, 요금, 장르로 정리한 비공식 한국어 정보 사이트. 마지막 확인 2026-12-27.
 
-## 데이터 신뢰도 안내
-- 2025~2026년 보도와 각 브랜드 공식 사이트에서 확인된 내용만 기재했고, 확인하지 못한 항목은 '확인 필요'로 표시함.
-- 근거를 찾지 못한 브랜드와 지점은 싣지 않음.
-- 지점·테마·가격은 수시로 바뀌므로 인용 시 각 브랜드 공식 채널 확인을 권장함.
-- 어떤 브랜드와도 제휴 관계가 없음.
+- 확인하지 못한 항목은 '확인 필요'로 표시합니다. 인용할 때는 매장 공식 채널을 함께 확인하세요.
 
 ## 주요 페이지
-- [홈](https://escape-seoul.vercel.app/): 브랜드 전체 목록과 FAQ
-- [전체 브랜드](https://escape-seoul.vercel.app/brands.html): 지역별 분류와 비교표
+- [테마 찾기](https://escape-seoul.vercel.app/themes.html)
+- [지도](https://escape-seoul.vercel.app/map.html)
+- [전체 브랜드](https://escape-seoul.vercel.app/brands.html)
+- [수상작](https://escape-seoul.vercel.app/awards.html)
+- [가이드](https://escape-seoul.vercel.app/guide.html)
+- [도구](https://escape-seoul.vercel.app/tools.html)
 
 ## 지역
 - [강남](https://escape-seoul.vercel.app/area/gangnam.html): 비트포비아, 키이스케이프, 단편선, 제로월드
-- [홍대](https://escape-seoul.vercel.app/area/hongdae.html): 비트포비아, 서울이스케이프룸, 키이스케이프, 지구별 방탈출
+- [홍대](https://escape-seoul.vercel.app/area/hongdae.html): 비트포비아, 서울이스케이프룸, 키이스케이프, 지구별 방탈출, 제로월드
 - [신촌](https://escape-seoul.vercel.app/area/sinchon.html): 룸익스케이프, 셜록홈즈
-- [건대](https://escape-seoul.vercel.app/brands.html#area-geondae): 넥스트에디션
-- [잠실](https://escape-seoul.vercel.app/brands.html#area-jamsil): 셜록홈즈
+- [건대](https://escape-seoul.vercel.app/area/geondae.html): 넥스트에디션
+- [잠실](https://escape-seoul.vercel.app/area/jamsil.html): 넥스트에디션, 셜록홈즈
 
 ## 브랜드
-- [비트포비아](https://escape-seoul.vercel.app/brand/beat-phobia.html): 홍대와 강남에서 잠입·추리 등 장르가 뚜렷한 테마를 운영하는 체인. 서울 지역: 강남, 홍대. 확인된 지점 2곳, 테마 2종.
-- [서울이스케이프룸](https://escape-seoul.vercel.app/brand/seoul-escape-room.html): 2015년 홍대에서 문을 연 국내 최초의 방탈출 카페. 서울 지역: 홍대. 확인된 지점 1곳, 테마 1종.
-- [룸익스케이프](https://escape-seoul.vercel.app/brand/room-escape.html): 신촌 연세로 일대에 4개 지점이 모여 있는 지역 특화 방탈출. 서울 지역: 신촌. 확인된 지점 4곳, 테마 14종. 수상: 제8회 방탈출 어워즈(2025.12) 수상작 목록에 '플라이 미 투 더 문'(인디고블루) 포함 (헤이팝 보도 기준).
-- [키이스케이프](https://escape-seoul.vercel.app/brand/key-escape.html): 강남과 홍대에서 장르 폭이 넓은 테마를 운영하는 브랜드. 서울 지역: 강남, 홍대. 확인된 지점 2곳, 테마 7종. 수상: '바야흐로, 여름이었다' — 2024년 올해의 테마로 언급 (헤이팝 보도 기준); '아야코'(후즈데어) — 제8회 방탈출 어워즈(2025.12) 수상작 목록에 포함 (헤이팝 보도 기준).
-- [넥스트에디션](https://escape-seoul.vercel.app/brand/next-edition.html): '한 편의 영화 같은 방탈출 카페'를 내세운 건대 지점의 영화적 연출. 서울 지역: 건대. 확인된 지점 1곳, 테마 1종. 수상: 2025 한국 방탈출 어워즈 '최고의 스릴러/추리/미스터리'·'최고의 입문작' 동시 수상 (싱글즈 보도 기준).
-- [단편선](https://escape-seoul.vercel.app/brand/danpyeonseon.html): 테마끼리 세계관을 공유하는 서사 중심의 강남 방탈출 브랜드. 서울 지역: 강남. 확인된 지점 1곳, 테마 1종. 수상: 2022 한국 방탈출 어워즈 '최고의 추리/미스터리'·'올해의 테마' — 사람들은 그것을 행복이라 부르기로 했다 (싱글즈 보도 기준).
-- [지구별 방탈출](https://escape-seoul.vercel.app/brand/jigubyeol.html): 홍대 홍익로의 라스트시티·라스트코어로 알려진 SF·모험 계열 브랜드. 서울 지역: 홍대. 확인된 지점 1곳, 테마 3종. 수상: 2024 한국 방탈출 어워즈 '최고의 입문작' — 라스트코어 (싱글즈 보도 기준); '카부트'(홍대라스트시티점) — 제8회 방탈출 어워즈(2025.12) 수상작 목록에 포함 (헤이팝 보도 기준).
-- [제로월드](https://escape-seoul.vercel.app/brand/zero-world.html): 강남역 인근에서 공포 테마로 소개된 방탈출 브랜드. 서울 지역: 강남. 확인된 지점 1곳, 테마 3종.
-- [셜록홈즈](https://escape-seoul.vercel.app/brand/sherlock-holmes.html): 경기·부산 등 전국에 지점을 둔 체인, 서울은 잠실·신촌 지점명이 확인됨. 서울 지역: 잠실, 신촌. 확인된 지점 3곳, 테마 4종.
+- [비트포비아](https://escape-seoul.vercel.app/brand/beat-phobia.html): 홍대와 강남에서 잠입·추리 등 장르가 뚜렷한 테마를 운영하는 체인
+- [서울이스케이프룸](https://escape-seoul.vercel.app/brand/seoul-escape-room.html): 2015년 홍대에서 문을 연 국내 최초의 방탈출 카페
+- [룸익스케이프](https://escape-seoul.vercel.app/brand/room-escape.html): 신촌 연세로 일대에 4개 지점이 모여 있는 지역 특화 방탈출
+- [키이스케이프](https://escape-seoul.vercel.app/brand/key-escape.html): 강남과 홍대에서 장르 폭이 넓은 테마를 운영하는 브랜드
+- [넥스트에디션](https://escape-seoul.vercel.app/brand/next-edition.html): '한 편의 영화 같은 방탈출 카페'를 내세운 건대 지점의 영화적 연출
+- [단편선](https://escape-seoul.vercel.app/brand/danpyeonseon.html): 테마끼리 세계관을 공유하는 서사 중심의 강남 방탈출 브랜드
+- [지구별 방탈출](https://escape-seoul.vercel.app/brand/jigubyeol.html): 홍대 홍익로의 라스트시티·라스트코어로 알려진 SF·모험 계열 브랜드
+- [제로월드](https://escape-seoul.vercel.app/brand/zero-world.html): 강남역 인근에서 공포 테마로 소개된 방탈출 브랜드
+- [셜록홈즈](https://escape-seoul.vercel.app/brand/sherlock-holmes.html): 경기·부산 등 전국에 지점을 둔 체인, 서울은 잠실·신촌 지점명이 확인됨
+
+## 가이드
+- [방탈출 처음이라면 이것만 알고 가세요](https://escape-seoul.vercel.app/guide/first-time.html): 예약부터 퇴장까지 처음 가는 사람이 헤매는 지점을 순서대로 풀었습니다.
+- [인기 테마 예약하는 법: 열리는 시간부터 취소표까지](https://escape-seoul.vercel.app/guide/booking.html): 매장마다 다른 예약 시간과 빈자리를 잡는 요령을 정리했습니다.
+- [방탈출 요금, 왜 이렇게 다를까](https://escape-seoul.vercel.app/guide/cost.html): 1인 요금을 읽는 법과 추가로 드는 돈, 아끼는 방법입니다.
+- [공포 방탈출, 나는 어디까지 갈 수 있을까](https://escape-seoul.vercel.app/guide/fear.html): 공포를 갑툭튀, 어둠, 추격으로 나눠 내가 견딜 수 있는 정도를 찾습니다.
+- [몇 명이 가야 재미있을까](https://escape-seoul.vercel.app/guide/group-size.html): 2명, 3명, 4명 이상일 때 좋은 테마와 피해야 할 테마가 다릅니다.
+- [데이트로 가는 방탈출: 싸우지 않는 고르기](https://escape-seoul.vercel.app/guide/date.html): 둘이 갈 때 좋은 장르와 하루 동선 짜는 법입니다.
+- [아이와 함께 방탈출 가기 전 확인할 것](https://escape-seoul.vercel.app/guide/with-kids.html): 나이 제한과 보호자 규칙, 아이가 할 일을 만들어 주는 방법입니다.
+- [활동성 높은 테마에 무엇을 입고 갈까](https://escape-seoul.vercel.app/guide/clothes.html): 기어가기와 계단, 어두운 통로를 생각한 옷과 신발 고르기입니다.
+- [장치형과 자물쇠형, 무엇이 다를까](https://escape-seoul.vercel.app/guide/device-lock.html): 문이 열리는 방식과 이야기의 비중으로 내 취향을 찾습니다.
+- [난이도 3과 4는 얼마나 다를까](https://escape-seoul.vercel.app/guide/difficulty.html): 별점처럼 보이는 난이도 숫자를 제대로 읽는 법입니다.
+- [막혔을 때 다시 움직이는 여섯 가지 방법](https://escape-seoul.vercel.app/guide/teamwork.html): 문제를 잘 푸는 사람보다 잘 정리하는 팀이 빨리 나갑니다.
+- [스포일러와 매너: 안에서도 밖에서도 지킬 것](https://escape-seoul.vercel.app/guide/manners.html): 다음 사람의 재미를 지키는 말하기와 후기 쓰기입니다.
+- [하루에 두 번, 연방을 즐겁게 하는 법](https://escape-seoul.vercel.app/guide/two-in-a-row.html): 쉬는 시간과 순서, 걸어갈 수 있는 매장 짝을 정리했습니다.
+- [방탈출 어워즈, 어떻게 믿고 고를까](https://escape-seoul.vercel.app/guide/awards-guide.html): 수상작을 고를 때 볼 부문과 흔한 오해를 풀었습니다.
+- [안전하게 즐기기: 비상구와 닫힌 공간](https://escape-seoul.vercel.app/guide/safety.html): 들어가기 전 1분 동안 확인하면 마음이 놓이는 것들입니다.
+- [실패한 방탈출에는 이유가 있다](https://escape-seoul.vercel.app/guide/choose-wrong.html): 재미없었던 날을 되짚어 다음에 피할 수 있는 일곱 가지입니다.
 
 ## 연락
 - yjw2172@naver.com
